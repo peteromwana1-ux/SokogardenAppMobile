@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:background="#021A54"
+    android:layout_height="match_parent"
+    tools:context=".AboutActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="ABOUT APP"
+        android:textSize="40sp"
+        android:textColor="@color/white"
+        android:textAlignment="center"
+        android:textStyle="bold"
+        android:padding="5dp"
+        android:background="@drawable/shape"/>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="605dp"
+        android:layout_margin="10dp"
+        android:background="@drawable/form_bg_shape"
+        android:orientation="vertical"
+        android:padding="10dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="@color/black"
+            android:text="THIS IS SOKOGARDEN , AN APP CREATED TO LEARN
+ANDROID DEVELOPMENT . IT HAS THE FOLLOWING FEATURES SUCH AS ADS ,ACTIVITIES ,INTENTS ETC
+.I will be using this knowledge to creata other apps"
+            android:textSize="20sp"
+            android:background="@drawable/edittext_shape"
+            android:padding="10dp"
+            android:id="@+id/about_text"/>
+
+        <Button
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="SPEAK NOW"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_margin="10dp"
+            android:backgroundTint="#FFCEE3"
+            android:id="@+id/speak_button"/>
+
+
+
+
+</LinearLayout>
+    </LinearLayout>

@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:id="@+id/main"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:background="#021A54"
+tools:context=".SignInActivity">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="LOG IN"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:textAlignment="center"
+        android:textColor="@color/white"
+        android:background="@drawable/shape"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/form_bg_shape"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:layout_margin="10dp">
+
+<!--EMAIL-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:textSize="20sp"
+        android:text="Email"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        android:layout_marginLeft="10dp" />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="enter your email  "
+        android:textColorHint="#BFBABA"
+        android:textColor="@color/black"
+        android:padding="15dp"
+        android:id="@+id/email"
+        android:layout_marginBottom="5dp"
+        android:inputType="textEmailAddress"
+        android:background="@drawable/edittext_shape"/>
+    <!--password-->
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:textSize="20sp"
+        android:text="Password"
+        android:textColor="@color/white"
+        android:layout_marginLeft="10dp" />
+
+    <EditText
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="enter your password  "
+        android:textColorHint="#BFBABA"
+        android:textColor="@color/black"
+       android:inputType="textPassword"
+        android:padding="15dp"
+        android:id="@+id/password"
+        android:layout_marginBottom="5dp"
+        android:background="@drawable/edittext_shape"/>
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SIGNIN"
+        android:textSize="20sp"
+        android:backgroundTint="#FFCEE3"
+        android:padding="15dp"
+        android:textColor="@color/white"
+        android:layout_marginTop="10dp"
+        android:id="@+id/signin"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Don't  have an account ?"
+        android:textSize="20sp"
+        android:textAlignment="center"
+        android:textColor="@color/white"/>
+
+    <Button
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="CREATE AN ACCOUNT"
+        android:backgroundTint="@android:color/transparent"
+        android:id="@+id/signup"
+        android:textSize="20sp"/>
+</LinearLayout>
+</LinearLayout>
